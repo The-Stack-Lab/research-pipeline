@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+research_raw/*/
+research_reviews/*/
+research_final/*/
+logs/*.log
